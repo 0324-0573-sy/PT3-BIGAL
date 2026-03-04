@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jollibee - Dessert</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="images/logo.png" alt="Jollibee Logo">
+    <h1>Jollibee - Dessert</h1>
+</header>
+
+<nav>
+    <a href="index.html">Main Course</a>
+    <a href="drinks.html">Drinks</a>
+    <a href="dessert.html">Dessert</a>
+</nav>
+
+<div class="container">
+
+    <div class="menu-item">
+        <img src="images/peachmangopie.png" alt="Peach Mango Pie">
+        <h3>Peach Mango Pie (₱50)</h3>
+        Quantity: <input type="number" id="qty0" min="0">
+    </div>
+
+    <div class="menu-item">
+        <img src="images/sundae.png" alt="Sundae">
+        <h3>Sundae Chocolate (₱55)</h3>
+        Quantity: <input type="number" id="qty1" min="0">
+    </div>
+
+    <div class="menu-item">
+        <img src="images/minisundae.avif" alt="Mini Sundae">
+        <h3>Mini Sundae (₱33)</h3>
+        Quantity: <input type="number" id="qty2" min="0">
+    </div>
+
+    <h3>Enter Age:</h3>
+    <input type="number" id="age" min="0">
+
+    <br>
+    <button onclick="computeTotal([50,55,33])">Compute Total</button>
+
+    <div class="result-box">
+        <p id="originalTotal"></p>
+        <p id="discount"></p>
+        <p id="finalTotal"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
